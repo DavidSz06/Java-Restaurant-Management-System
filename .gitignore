@@ -1,0 +1,6 @@
+target/
+data/
+.superpowers/
+.idea/
+*.iml
+config.properties
